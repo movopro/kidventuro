@@ -2,8 +2,8 @@
  "note": "Written by scripts/build-sitemaps.mjs: the content hash and lastmod of every sitemap page. A page gets a new lastmod only when its HTML changes.",
  "pages": {
   "/": {
-   "sha1": "04170a0a7d72043ecda520b23b027cd80d5e13ff",
-   "lastmod": "2026-11-18"
+   "sha1": "068e798240bce2718bd5fbd2a502e5647f2e8ea3",
+   "lastmod": "2026-12-23"
   },
   "/best-family-destinations-this-month.html": {
    "sha1": "0d3e5f226075d6d8dd56cddfaa509d5b98da6ae3",
@@ -14,364 +14,364 @@
    "lastmod": "2026-11-18"
   },
   "/destinations/abu-dhabi.html": {
-   "sha1": "5018b1b2b899e18a26eeb3a3e9e5db9d36768162",
-   "lastmod": "2026-11-18"
+   "sha1": "38946970bf5e276be4b0af3dd5a8556225913bbf",
+   "lastmod": "2026-12-23"
   },
   "/destinations/amsterdam.html": {
-   "sha1": "8d830dbadbcd9a20c553022bdc7297e923033579",
-   "lastmod": "2026-11-18"
+   "sha1": "2fddbb04413dd73ca0ed83cccac8649941fb7503",
+   "lastmod": "2026-12-23"
   },
   "/destinations/athens.html": {
-   "sha1": "19e39d63e0c96924842b5d6748fea9439f6f1a95",
-   "lastmod": "2026-11-18"
+   "sha1": "e3efd2044f214439e5e816e0a29832ebc845f03d",
+   "lastmod": "2026-12-23"
   },
   "/destinations/banff.html": {
-   "sha1": "89aa15a2c42d9a55a920271c2bf4bc624dab3692",
-   "lastmod": "2026-10-31"
+   "sha1": "bbfbbc3f0a48268ace302155f462a95147dd6506",
+   "lastmod": "2026-12-23"
   },
   "/destinations/bangkok.html": {
-   "sha1": "4f31691b2eed8dd33e1e1b0bb65e9d7b282cef27",
-   "lastmod": "2026-11-18"
+   "sha1": "7367aaba761e32e9f2dd636527ac626f86db4030",
+   "lastmod": "2026-12-23"
   },
   "/destinations/barcelona.html": {
-   "sha1": "a1b956908dfaefb2a95c846d3e4c670b49014507",
-   "lastmod": "2026-11-18"
+   "sha1": "3285e554b4064ce2d3e86640ea68054b5c3d308d",
+   "lastmod": "2026-12-23"
   },
   "/destinations/bergen.html": {
-   "sha1": "2a62366ae54ef9aa31c3065441cb870529c715e2",
-   "lastmod": "2026-10-31"
+   "sha1": "f87f5147eb138ec88b6a9bfd5b658351aa4dd71f",
+   "lastmod": "2026-12-23"
   },
   "/destinations/berlin.html": {
-   "sha1": "a10ba2de0d9ed3a319fe9846a63841baec6caa85",
-   "lastmod": "2026-11-18"
+   "sha1": "28c257d600646b9a4205f3bdd909a43bb07274b3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/billund.html": {
-   "sha1": "edbb60691ca7f356f3c94c0d90e0deb2b4e2fdb1",
-   "lastmod": "2026-10-31"
+   "sha1": "8fa2dd2d31fca1a19ef0836688c38e975df7d9c7",
+   "lastmod": "2026-12-23"
   },
   "/destinations/bruges.html": {
-   "sha1": "e677ee7b4e5a880e39fd39972038ff1c6acf021e",
-   "lastmod": "2026-11-18"
+   "sha1": "e4fd39d4b3b5473e8505fd7215166f9f253a31a7",
+   "lastmod": "2026-12-23"
   },
   "/destinations/brussels.html": {
-   "sha1": "93a31c4db8ffb9eec2b6d5694127fa54a86e448b",
-   "lastmod": "2026-11-18"
+   "sha1": "9074672f3beab44e7bb017aced06c2f76859efe2",
+   "lastmod": "2026-12-23"
   },
   "/destinations/bucharest.html": {
-   "sha1": "f745ac4f92c705cf12ece1733a7d4623f24a6c48",
-   "lastmod": "2026-11-18"
+   "sha1": "3789ff6c2122164b00c91008fbab739cfd5de200",
+   "lastmod": "2026-12-23"
   },
   "/destinations/budapest.html": {
-   "sha1": "424d63275df25b4c72576f77e378fd7e4567a327",
-   "lastmod": "2026-11-18"
+   "sha1": "b44a2b92a7bf187386dd8005c88a92ec68e76328",
+   "lastmod": "2026-12-23"
   },
   "/destinations/busan.html": {
-   "sha1": "3834ec498585e2f7f33a92169dda6c03a2311224",
-   "lastmod": "2026-10-31"
+   "sha1": "abd00120df0ee827d3855892b3c02afa85728114",
+   "lastmod": "2026-12-23"
   },
   "/destinations/cartagena.html": {
-   "sha1": "aaabf596e27e5cffea1d154bb710bc5108b60377",
-   "lastmod": "2026-10-31"
+   "sha1": "2ddfc207e34c114c785e7daf05cc839badfe7816",
+   "lastmod": "2026-12-23"
   },
   "/destinations/copenhagen.html": {
-   "sha1": "de411343fb74e4c8aa47f6005225a90b8cf595a4",
-   "lastmod": "2026-11-18"
+   "sha1": "5bec66ad06d75f2dee490467cce5eee1bdfe2bb6",
+   "lastmod": "2026-12-23"
   },
   "/destinations/cusco.html": {
-   "sha1": "969fea1b91f98164e2e0fc0debd12e559ecdc761",
-   "lastmod": "2026-10-31"
+   "sha1": "f59aac438cdb341188c4e82654694489bdd31b8d",
+   "lastmod": "2026-12-23"
   },
   "/destinations/dubai.html": {
-   "sha1": "c0450468245d6e316e088c80e02a10d8c054020b",
-   "lastmod": "2026-11-18"
+   "sha1": "a42e0db25838850b8f6c2c7ec62bbd547ce5f1ec",
+   "lastmod": "2026-12-23"
   },
   "/destinations/dublin.html": {
-   "sha1": "ea40dab0fb702a1f08cd206e55f1add111be3226",
-   "lastmod": "2026-11-18"
+   "sha1": "4e7c52024e192421f864dbdddc78cc03e49588fb",
+   "lastmod": "2026-12-23"
   },
   "/destinations/dubrovnik.html": {
-   "sha1": "7838816d32198ba66b8d9a34a68f6dafc5d4ece7",
-   "lastmod": "2026-11-18"
+   "sha1": "606f2edb5fcc83c3b4389820a9df42277c183802",
+   "lastmod": "2026-12-23"
   },
   "/destinations/edinburgh.html": {
-   "sha1": "d325a812066e3a9b7e6f6a651bc31986d0f1d7ec",
-   "lastmod": "2026-11-18"
+   "sha1": "bc90b04e611de6bb25f0448a870a26fd80f2715c",
+   "lastmod": "2026-12-23"
   },
   "/destinations/florence.html": {
-   "sha1": "2bab1289272dbb526fadd760767be79d25066900",
-   "lastmod": "2026-11-18"
+   "sha1": "a42564e391852ad15561cafe803b7410864aed07",
+   "lastmod": "2026-12-23"
   },
   "/destinations/funchal.html": {
-   "sha1": "02fb32b50063776ccad1d740523267557c673e27",
-   "lastmod": "2026-10-31"
+   "sha1": "e3aacc785ad5e9a6511a396328e8310a5e3616c5",
+   "lastmod": "2026-12-23"
   },
   "/destinations/gothenburg.html": {
-   "sha1": "0bed63ac4a370f56239ca06c10ca4b4bab7aa900",
-   "lastmod": "2026-10-31"
+   "sha1": "287daeb7a2f3cfcb3a9c307e488dd947b6fe3326",
+   "lastmod": "2026-12-23"
   },
   "/destinations/hamburg.html": {
-   "sha1": "3d9b829688e9b18ab0cfb34ebbcd5ce256535652",
-   "lastmod": "2026-10-31"
+   "sha1": "19e4facd6f364d3ebb61845c5ce79500dd5aebdf",
+   "lastmod": "2026-12-23"
   },
   "/destinations/helsinki.html": {
-   "sha1": "c05c3a5b60d112b4567aae30ffa9806af6c363dc",
-   "lastmod": "2026-11-18"
+   "sha1": "30645dbfed5ece228ace12f1a2740636b1c9c082",
+   "lastmod": "2026-12-23"
   },
   "/destinations/hiroshima.html": {
-   "sha1": "6305053fadbf50f20007416a52d40d7edeb9a053",
-   "lastmod": "2026-10-31"
+   "sha1": "c5e4b4829ccb85ed6f887a341d6554e8183009d3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/hoi-an.html": {
-   "sha1": "5d6e797a27a23b9ee5aaa5f36e98b068246e9c5a",
-   "lastmod": "2026-10-31"
+   "sha1": "9b70d6c36b9727c045e8397f17c283520f28fbd3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/hong-kong.html": {
-   "sha1": "ed952f7bf677f33fe0b823f5ee3bf160fc9dd043",
-   "lastmod": "2026-11-18"
+   "sha1": "f8bf3f84ee8883605a8f47b8119cf08c0f0d254f",
+   "lastmod": "2026-12-23"
   },
   "/destinations/innsbruck.html": {
-   "sha1": "efc83eaa35239d6aa872561901b54ea6627915e2",
-   "lastmod": "2026-10-31"
+   "sha1": "abd26cae3a8818d86d98909b2e685925f8f8bf3a",
+   "lastmod": "2026-12-23"
   },
   "/destinations/interlaken.html": {
-   "sha1": "4f449c19a4c31777942299a5fe9c9fa9f10695e9",
-   "lastmod": "2026-10-31"
+   "sha1": "a9c132ee63ee638bd55626f46c18379671f55248",
+   "lastmod": "2026-12-23"
   },
   "/destinations/istanbul.html": {
-   "sha1": "c14d436de5b9c140946a39082a76c4c84489ee44",
-   "lastmod": "2026-11-18"
+   "sha1": "ac34c7d8be80438f8ab4012ce40310c7d1aa2871",
+   "lastmod": "2026-12-23"
   },
   "/destinations/jeju.html": {
-   "sha1": "0feeb51e6f351fb23bcf53dc2402397794987863",
-   "lastmod": "2026-10-31"
+   "sha1": "ad647a4c7a3a67d2b6613ba49ad609e690d0b917",
+   "lastmod": "2026-12-23"
   },
   "/destinations/kandy.html": {
-   "sha1": "9d4178c8f26152648b0107c885e235e769f8d8c8",
-   "lastmod": "2026-10-31"
+   "sha1": "166caa868e35073f45bb7cd2b061a84d764881c7",
+   "lastmod": "2026-12-23"
   },
   "/destinations/krabi.html": {
-   "sha1": "54c760a5f9356b24df90d25cc73955618b8c335b",
-   "lastmod": "2026-10-31"
+   "sha1": "8ae1a2c755d4cd970faa3a779c5e89eddb4378d3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/krakow.html": {
-   "sha1": "98a50504b649979e5f023a0a3e88fcad72f74016",
-   "lastmod": "2026-11-18"
+   "sha1": "4d16ae068c18e72e49fdf3955eef331f04c3155a",
+   "lastmod": "2026-12-23"
   },
   "/destinations/kuala-lumpur.html": {
-   "sha1": "80230767bd5feca4470bde97462a1429a739863b",
-   "lastmod": "2026-11-18"
+   "sha1": "f42578a2baf5089a9eee5fbeb473341838ba25a1",
+   "lastmod": "2026-12-23"
   },
   "/destinations/kyoto.html": {
-   "sha1": "33acbe8ca053abe72424f6d1ad26f6087fba75ec",
-   "lastmod": "2026-11-18"
+   "sha1": "7721ae648e1a0aa3cad0911f304de6f43665283b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/la-fortuna.html": {
-   "sha1": "9127a9150c130f5c3bdf800eaece95509e565fb4",
-   "lastmod": "2026-10-31"
+   "sha1": "7d3fe7061dcbbe60d9fd3a7bf1df79c579fb0d43",
+   "lastmod": "2026-12-23"
   },
   "/destinations/lisbon.html": {
-   "sha1": "279f71fe6a3010377c83aa6cf6db6bd9e229470a",
-   "lastmod": "2026-11-18"
+   "sha1": "b0c6bcf0f9a70bd7e7488e4991f2b767cacfbc5b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/ljubljana.html": {
-   "sha1": "8e3647638264411f24b01fb24383d4521d84897a",
-   "lastmod": "2026-10-31"
+   "sha1": "d0f49192ae6145ca7c199fdcdf8d0315ddfd2fb5",
+   "lastmod": "2026-12-23"
   },
   "/destinations/london.html": {
-   "sha1": "ddf4315cb15d45409f95d1786a5900cc7a4b0e43",
-   "lastmod": "2026-11-18"
+   "sha1": "1338035b09aa89a95b836fd675078a4644a7bb5b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/luang-prabang.html": {
-   "sha1": "88890eaa42c8246cb6911f22ebdfbc4cc564630e",
-   "lastmod": "2026-10-31"
+   "sha1": "77842705d9c7b69f4cffc5c8df45f1cfaf3144f5",
+   "lastmod": "2026-12-23"
   },
   "/destinations/lyon.html": {
-   "sha1": "de1aa3d4d719955e5c9555c773cbc739664b2aa6",
-   "lastmod": "2026-10-31"
+   "sha1": "7643a49dd0efee2fd42ae95c6e1ba599afd23c1b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/macau.html": {
-   "sha1": "30cb485518bfd502014611f3cfd74658753a2d53",
-   "lastmod": "2026-10-31"
+   "sha1": "109d185aeb8bf3b2aee1affae3f48651477d7cfc",
+   "lastmod": "2026-12-23"
   },
   "/destinations/madrid.html": {
-   "sha1": "341d9b470a38f8b596703c6ce273f8e77ae63a85",
-   "lastmod": "2026-11-18"
+   "sha1": "6adefc69c16c05d6a75e37ba05154517c676c9b7",
+   "lastmod": "2026-12-23"
   },
   "/destinations/milan.html": {
-   "sha1": "50b04f06f5ae06f8ce73e5b3b6e6c0f71ea0849d",
-   "lastmod": "2026-11-18"
+   "sha1": "fefd811e25f7b4b0d70955bb205393435f48c3be",
+   "lastmod": "2026-12-23"
   },
   "/destinations/munich.html": {
-   "sha1": "20c384a28c88d95d824e564991a056a2112db7b1",
-   "lastmod": "2026-11-18"
+   "sha1": "628ef015880a4c50aaca76f877dbb55db41db3e2",
+   "lastmod": "2026-12-23"
   },
   "/destinations/naples.html": {
-   "sha1": "30b4d77e53bb26c151e67748927f92f6b7ad9fb7",
-   "lastmod": "2026-11-18"
+   "sha1": "67f08c08ade971c8c161b6f7f0d8cb42807d505c",
+   "lastmod": "2026-12-23"
   },
   "/destinations/nara.html": {
-   "sha1": "0179951c91d053f28a99af43fbed0c7731fac53b",
-   "lastmod": "2026-10-31"
+   "sha1": "96b7fdedbfcb1a403a14986712734cd518e1ca22",
+   "lastmod": "2026-12-23"
   },
   "/destinations/new-york.html": {
-   "sha1": "548ea1a216d62643cc0b6a9fd61d2a61cba2ab52",
-   "lastmod": "2026-11-18"
+   "sha1": "25eac1cd829e095932208454e9cf0e56ccee4557",
+   "lastmod": "2026-12-23"
   },
   "/destinations/nice.html": {
-   "sha1": "28f93c6fa3b002287d1885a347faad3035fb04b4",
-   "lastmod": "2026-11-18"
+   "sha1": "277627ef6bf339cd2ed10b8dac0c29412384bb17",
+   "lastmod": "2026-12-23"
   },
   "/destinations/oaxaca.html": {
-   "sha1": "e279214a0662ed40b53d52c0a70ee81406b73526",
-   "lastmod": "2026-10-31"
+   "sha1": "f0c109b3494d44e719d6a3a1309bb96e75c6ff19",
+   "lastmod": "2026-12-23"
   },
   "/destinations/okinawa.html": {
-   "sha1": "1eac8e7fd7b8293143e25ec352086af2d57b6ffd",
-   "lastmod": "2026-10-31"
+   "sha1": "96d81c41930f2d0a30e4051de8bd47a5a686dfd8",
+   "lastmod": "2026-12-23"
   },
   "/destinations/orlando.html": {
-   "sha1": "f8b2dd51eee3422de3402ba716f4ad116e9f7efa",
-   "lastmod": "2026-11-18"
+   "sha1": "2f75b650efde7940f6e6aac46af3e670cdef106b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/oslo.html": {
-   "sha1": "b6d75ca734c441ff28917e894d74d78ecb3a2c45",
-   "lastmod": "2026-11-18"
+   "sha1": "9daba622820d1a577f0d3ddadf95765a311a4354",
+   "lastmod": "2026-12-23"
   },
   "/destinations/palma-de-mallorca.html": {
-   "sha1": "8051a4f408ae219b6ca0ffeac484f38319afdadf",
-   "lastmod": "2026-10-31"
+   "sha1": "eb4f1fc0805b7996ea5f0ac937918dde256a07da",
+   "lastmod": "2026-12-23"
   },
   "/destinations/panama-city.html": {
-   "sha1": "65a7e84d0d284b246b5f7293525828c60c54ab45",
-   "lastmod": "2026-10-31"
+   "sha1": "2fe34cbead208ccee76261d89401f899299ef4fd",
+   "lastmod": "2026-12-23"
   },
   "/destinations/paris.html": {
-   "sha1": "ebfba6c47b4ea2fa8c9d4f06374c47e33b2b5c0d",
-   "lastmod": "2026-11-18"
+   "sha1": "23b313801854cb60d148a9518fb9d373ecfc16fa",
+   "lastmod": "2026-12-23"
   },
   "/destinations/penang.html": {
-   "sha1": "386c4837d5ee8511c95f9e8df085529b5503eb6d",
-   "lastmod": "2026-10-31"
+   "sha1": "6a32e139df080bc6a3887ef303c5b315bb994347",
+   "lastmod": "2026-12-23"
   },
   "/destinations/philadelphia.html": {
-   "sha1": "f6b15e7f0aa8817a13bc7450cf0265d4b047b0ff",
-   "lastmod": "2026-10-31"
+   "sha1": "07b342ef121378ab4e56f938f9f81dc8a710904b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/porto.html": {
-   "sha1": "9216aae3756bc6e76cc45ff655b95f21709d7b5f",
-   "lastmod": "2026-11-18"
+   "sha1": "e384ee95b062b04eaaf23310f5333bfa1618257d",
+   "lastmod": "2026-12-23"
   },
   "/destinations/prague.html": {
-   "sha1": "236e57850ac202afa8cf678d964a50a00037f244",
-   "lastmod": "2026-11-18"
+   "sha1": "b062ee83fe1bafee75e265c6c5e9a2547850c43c",
+   "lastmod": "2026-12-23"
   },
   "/destinations/quebec-city.html": {
-   "sha1": "a9ce9a02c66fc8012965206109df351bf3447350",
-   "lastmod": "2026-10-31"
+   "sha1": "af78949e1a6eaf19627c3089e708f325e1944aa3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/reykjavik.html": {
-   "sha1": "a4e0a8b253ca27466386b191d8a14cc1b7e19e10",
-   "lastmod": "2026-11-18"
+   "sha1": "59257e236b9a7a84f59f7d3dd92a2d1e3afe7d4b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/riga.html": {
-   "sha1": "95f7df82d2bfeee0f79e91854f7a75be39872962",
-   "lastmod": "2026-10-31"
+   "sha1": "75af1ecfdf3998c6c767aa66ce01a6d6cbeb25e2",
+   "lastmod": "2026-12-23"
   },
   "/destinations/rome.html": {
-   "sha1": "b5649a1c607ece29fca9788af173d79fafb232ec",
-   "lastmod": "2026-11-18"
+   "sha1": "bacc7ec455ac0b6a74b423c3610c30a5387574fc",
+   "lastmod": "2026-12-23"
   },
   "/destinations/rovaniemi.html": {
-   "sha1": "ee704657ca6f5adb60bf680c2cff84803a558f82",
-   "lastmod": "2026-10-31"
+   "sha1": "61c17f382c0358fb934f6f9e191aa059d8d472ed",
+   "lastmod": "2026-12-23"
   },
   "/destinations/salzburg.html": {
-   "sha1": "268cca5eba29ad170e95360f3eec538fcf2bafbd",
-   "lastmod": "2026-11-18"
+   "sha1": "746edd2fcf293d0f0b3557cc7a8aac57aca778dd",
+   "lastmod": "2026-12-23"
   },
   "/destinations/san-antonio.html": {
-   "sha1": "217bbc9d5dcdbf759ad691fd649f5482f1e9f557",
-   "lastmod": "2026-10-31"
+   "sha1": "7a430f235b60ece3269f53b3171748d74d2d47d7",
+   "lastmod": "2026-12-23"
   },
   "/destinations/san-juan.html": {
-   "sha1": "2b01d4922e643b46c35bc9c60b1469615d4259a4",
-   "lastmod": "2026-10-31"
+   "sha1": "aa91b60dff961b41767e8bf141709391934e227f",
+   "lastmod": "2026-12-23"
   },
   "/destinations/santiago.html": {
-   "sha1": "d7f96cafc596eda63902b7de4a932202ddacfb3d",
-   "lastmod": "2026-10-31"
+   "sha1": "8ac64eecf6fe201c7dac7b128acf911e56a97fa3",
+   "lastmod": "2026-12-23"
   },
   "/destinations/sapporo.html": {
-   "sha1": "4bd0d20b21b9e28ff71d72357705b1af7e6d6573",
-   "lastmod": "2026-10-31"
+   "sha1": "405507f3fe585ecacc16c4119c22824ee44908ee",
+   "lastmod": "2026-12-23"
   },
   "/destinations/seattle.html": {
-   "sha1": "955c98199d6c5e0f3fb711231ef4d4bc8ad1b202",
-   "lastmod": "2026-10-31"
+   "sha1": "5a79d1dd172321dd185e16c1ddc258877b26f2a5",
+   "lastmod": "2026-12-23"
   },
   "/destinations/seoul.html": {
-   "sha1": "7642670c5a81df8e6fad1d8ed5fb864fff887215",
-   "lastmod": "2026-11-18"
+   "sha1": "7d77eaa58ffa83610623653501da597a2a0a004e",
+   "lastmod": "2026-12-23"
   },
   "/destinations/seville.html": {
-   "sha1": "f66128b8650f2909124d0d11ff5428b69f3b74f9",
-   "lastmod": "2026-11-18"
+   "sha1": "2dedf2e4e7d60556cfe0e4aed658d303d5181d40",
+   "lastmod": "2026-12-23"
   },
   "/destinations/singapore.html": {
-   "sha1": "63272e2ad433f24ec63211dbd32a555350b86902",
-   "lastmod": "2026-11-18"
+   "sha1": "39355734d6d7da218916c6430d27611f8d63adf4",
+   "lastmod": "2026-12-23"
   },
   "/destinations/sofia.html": {
-   "sha1": "24b2cf1eae49f35a5dbadfa2ba178bfa2d809e4c",
-   "lastmod": "2026-11-18"
+   "sha1": "186e2bb260c329699d00a0c067d8023abff96571",
+   "lastmod": "2026-12-23"
   },
   "/destinations/stockholm.html": {
-   "sha1": "d9e620d9e15fd1148c4e95618e927848ef6fa433",
-   "lastmod": "2026-11-18"
+   "sha1": "fb1e39d5a1453554f4b89b1b4158e7f2aea6a2bf",
+   "lastmod": "2026-12-23"
   },
   "/destinations/strasbourg.html": {
-   "sha1": "07ec2b4cad81db3333994e7a90f38b038a37be5a",
-   "lastmod": "2026-10-31"
+   "sha1": "4d369f09cc7fb98c30730fcfb7ad49d2da97f952",
+   "lastmod": "2026-12-23"
   },
   "/destinations/sydney.html": {
-   "sha1": "cc7bb1e9ec65061c28c3db16271efb4a37285e1c",
-   "lastmod": "2026-11-18"
+   "sha1": "5e8e56a41634e441ce1bbbedcfaaae5c0f0b6129",
+   "lastmod": "2026-12-23"
   },
   "/destinations/tallinn.html": {
-   "sha1": "ffcc203548e868412bf7a1546ab4101f4a1237aa",
-   "lastmod": "2026-10-31"
+   "sha1": "5f30782977cb2075eec073b54eef4b1b534e22d9",
+   "lastmod": "2026-12-23"
   },
   "/destinations/tenerife.html": {
-   "sha1": "f9314cf49e6c5d3170d82ecb2a3306e0093e6e06",
-   "lastmod": "2026-10-31"
+   "sha1": "abbf1365095bf78ca53fb3ad1fd0fcf227b8a984",
+   "lastmod": "2026-12-23"
   },
   "/destinations/tokyo.html": {
-   "sha1": "c314c9a90489ab03bff6fa59b38c5f5154ba07cd",
-   "lastmod": "2026-11-18"
+   "sha1": "dffc072523fb2887ed3af4004f7f90914155dd8b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/valencia.html": {
-   "sha1": "ef45d0f2ba05587df1b4c231b574de629a8759d6",
-   "lastmod": "2026-11-18"
+   "sha1": "7243cab10fb696bcccbd923428eb3723a53bd6dc",
+   "lastmod": "2026-12-23"
   },
   "/destinations/venice.html": {
-   "sha1": "3d7cdb3a4504c612b558811d665bb47e8b5a49ae",
-   "lastmod": "2026-11-18"
+   "sha1": "315ea224647423342a5081927d5ecda06e33323b",
+   "lastmod": "2026-12-23"
   },
   "/destinations/verona.html": {
-   "sha1": "98c145d9132a72412761334009bc69b78d371d2a",
-   "lastmod": "2026-10-31"
+   "sha1": "16cf1595d75a5e0270386afbe7eb145a1e77915f",
+   "lastmod": "2026-12-23"
   },
   "/destinations/vienna.html": {
-   "sha1": "612e7de73a0f56aa5112432ed5528b158338eea3",
-   "lastmod": "2026-11-18"
+   "sha1": "b44b904c39a3454f769db5e7ef740accff15716a",
+   "lastmod": "2026-12-23"
   },
   "/destinations/warsaw.html": {
-   "sha1": "795f8d81bc0cb0faed70375fa6594a50953ffd4b",
-   "lastmod": "2026-11-18"
+   "sha1": "76ba599e25956fe927e48c964864fd50155f7081",
+   "lastmod": "2026-12-23"
   },
   "/destinations/zurich.html": {
-   "sha1": "23924f9cd64636a5a2fd421cf43242b55ec5fe5a",
-   "lastmod": "2026-11-18"
+   "sha1": "ce8e26a590f37077bba9a90c299c9ac1ad7e8ac2",
+   "lastmod": "2026-12-23"
   },
   "/es/": {
    "sha1": "033430c7313d00c456e111f1e184c52cc183d05b",

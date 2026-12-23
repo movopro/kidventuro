@@ -41,7 +41,7 @@ function block(slug, dest) {
               <li>Opens right after payment, then Print / Save as PDF</li>
               <li>Fix or refund if something goes wrong</li>
             </ul>
-            <p class="kv-fine" style="margin:14px 0 0;font-size:.9rem">Quick pack (10 pages) from <span data-kv-price="mini">€5.90</span>, Family pack (up to 3 kids) <span data-kv-price="family">€14.90</span>. <a href="/#pricing">Compare packs</a></p>
+            <p class="kv-fine" style="margin:14px 0 0;font-size:.9rem">Mini pack (10 pages) from <span data-kv-price="mini">€5.90</span>, Family pack (up to 3 kids) <span data-kv-price="family">€14.90</span>. <a href="/#pricing">Compare packs</a></p>
           </div>
           <div data-kv-quickbuy data-destination="${esc(dest)}"></div>
         </div>
@@ -110,3 +110,6 @@ console.log(`conversion layer applied to ${changed} destination pages (${skipped
   fs.writeFileSync(smPath, crlf ? sm.replace(/\n/g, '\r\n') : sm);
   console.log(`sitemap: ${added} sample image entries added`);
 }
+
+// The free hunt as text on each page (scripts/apply-hunts.mjs).
+await import('./apply-hunts.mjs');
