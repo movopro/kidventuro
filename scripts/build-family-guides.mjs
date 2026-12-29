@@ -56,6 +56,7 @@ const UI = {
     desc: g => `${g.name} with kids aged 4–12: best ages, stroller tips, must-dos, rainy-day ideas, safety and real costs, plus a personalized printable ${g.name} activity book.`,
     kicker: g => `${g.name} with kids`, h1: g => `${g.name} family guide`,
     cta: g => `Create a ${g.name} activity book`, ctaHref: g => `/?destination=${encodeURIComponent(g.name)}#create`,
+    byAge: g => `Activities in ${g.name} for toddlers, preschoolers and school kids`, h1Age: g => `${g.name} with kids: activities by age`,
     quick: 'At a glance', bestAges: 'Best ages', stroller: 'Stroller', bestMonths: 'Best months', daily: 'Daily budget',
     ratings: { easy: 'Easy', mixed: 'Mixed', hard: 'Hard' },
     mustDos: g => `Top things to do in ${g.name} with kids`, rainy: 'Rainy-day and cold-day options', firstDay: 'A simple first day',
@@ -82,6 +83,7 @@ const UI = {
     desc: g => `${g.nameEs} con niños de 4 a 12 años: mejores edades, carrito, imprescindibles, planes para días de lluvia, seguridad y costes reales, más un cuaderno imprimible personalizado.`,
     kicker: g => `${g.nameEs} con niños`, h1: g => `Guía familiar de ${g.nameEs}`,
     cta: g => `Crear un cuaderno de ${g.nameEs}`, ctaHref: g => `/?lang=es&destination=${encodeURIComponent(g.name)}#create`,
+    byAge: g => `Actividades en ${g.nameEs} por edades: peques, preescolares y escolares`, h1Age: g => `${g.nameEs} con niños: actividades por edad`,
     quick: 'De un vistazo', bestAges: 'Mejores edades', stroller: 'Carrito', bestMonths: 'Mejores meses', daily: 'Presupuesto diario',
     ratings: { easy: 'Fácil', mixed: 'Variable', hard: 'Difícil' },
     mustDos: g => `Qué hacer en ${g.nameEs} con niños`, rainy: 'Planes para días de lluvia o frío', firstDay: 'Un primer día sencillo',
@@ -128,7 +130,7 @@ function guidePage(g, lang) {
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, description, inLanguage: lang, dateModified: TODAY,
+      { '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, description, inLanguage: lang, dateModified: g.updated || TODAY,
         isPartOf: { '@type': 'WebSite', name: 'Kidventuro', url: `${SITE}/` }, breadcrumb: { '@id': `${canonical}#breadcrumb` },
         image: { '@id': `${canonical}#image` },
         primaryImageOfPage: { '@type': 'ImageObject', '@id': `${canonical}#image`, url: cardUrl(g.slug, lang), contentUrl: cardUrl(g.slug, lang), encodingFormat: 'image/jpeg', width: 1200, height: 630, caption: cardAlt(name, lang), inLanguage: lang }, about: { '@id': `${canonical}#destination` } },
@@ -188,7 +190,7 @@ function guidePage(g, lang) {
       <section class="guide-hero">
         <div>
           <div class="seo-kicker">${g.flag} ${esc(t.kicker(g))} · ${esc(lang === 'es' ? g.countryEs : g.country)}</div>
-          <h1>${esc(t.h1(g))}</h1>
+          <h1>${esc(c.byAge ? t.h1Age(g) : t.h1(g))}</h1>
           <p class="seo-lead">${esc(c.intro)}</p>
           <a class="seo-cta" href="${t.ctaHref(g)}">${esc(t.cta(g))}</a>
         </div>
@@ -203,7 +205,11 @@ function guidePage(g, lang) {
       <section class="guide-two">
         <div><h2>${t.bestAges}</h2><p>${esc(c.ages.text)}</p></div>
         <div><h2>${t.stroller}</h2><p>${esc(c.stroller.text)}</p></div>
-      </section>
+      </section>${c.byAge ? `
+      <section class="seo-copy guide-wide">
+        <h2>${esc(t.byAge(g))}</h2>
+        <ul class="guide-cards">${c.byAge.map(m => `<li><h3>${esc(m.title)}</h3><p>${esc(m.text)}</p></li>`).join('')}</ul>
+      </section>` : ''}
       <section class="guide-pack">
         <h2>${t.packTitle}</h2>
         <p>${esc(t.packText(g))}</p>
@@ -259,8 +265,12 @@ function guidePage(g, lang) {
 `;
 }
 
+// The two answers added on 2026-12-15 (car seat on a plane, the grab bag). They live in a partial so that a rebuild cannot drop them, as it nearly did on 2026-12-29.
+const PACKING_EXTRA = (await readFile(new URL('./partials/packing-extra.en.txt', import.meta.url), 'utf8')).replace(/\r\n/g, '\n');
+
 // ---------- Marked-block helper ----------
 function replaceBlock(text, start, end, body, anchorBefore) {
+  text = text.replace(/\r\n/g, '\n');          // a checkout on Windows has CRLF: the old block was not found and a second one was added (2026-12-29)
   const re = new RegExp(`${start.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\s\\S]*?${end.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`);
   const block = `${start}${body}${end}`;
   if (re.test(text)) return text.replace(re, block);
@@ -503,7 +513,7 @@ for (const lang of ['en', 'es']) {
           <li>${L('Clothes scale with the nights but stop at a week: for longer trips the list plans one wash.', 'La ropa se ajusta a las noches hasta una semana: en viajes más largos se planea un lavado.')}</li>
           <li>${L('Weather and transport add their own items, from ear-pressure snacks on planes to sunshades in the car.', 'El clima y el transporte añaden lo suyo, desde algo para los oídos en el avión hasta parasoles en el coche.')}</li>
         </ul>
-        <p><a href="${UI[lang].monthHref}">${UI[lang].month}</a> · <a href="${UI[lang].hubHref}">${UI[lang].all}</a></p>
+${es ? '' : PACKING_EXTRA}        <p><a href="${UI[lang].monthHref}">${UI[lang].month}</a> · <a href="${UI[lang].hubHref}">${UI[lang].all}</a></p>
       </section>`;
   const ld = { '@context': 'https://schema.org', '@type': 'WebApplication', name: title.replace(' | Kidventuro', ''), url: `${SITE}${pagePath}`, applicationCategory: 'TravelApplication', operatingSystem: 'Any', inLanguage: lang, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } };
   await write(pagePath.slice(1), shell({ lang, path: pagePath, altPath, title, description, body, scripts: ['/tools/packing.js?v=' + TODAY], ld }));

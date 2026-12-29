@@ -17,6 +17,11 @@ function checkLang(block, tag, err) {
   exact(block.mustDos, 5, 'mustDos');
   exact(block.rainyDay, 3, 'rainyDay');
   exact(block.safety, 3, 'safety');
+  // Optional: what people search for is "activities for toddlers / preschoolers in <city>" (billund, 2026-12-29). Facts from the places' own pages only.
+  if (block.byAge !== undefined) {
+    exact(block.byAge, 3, 'byAge');
+    block.byAge.forEach((m, i) => { if (!/\d/.test(m.title || '') || words(m.text) < 20) err(`${tag}.byAge[${i}] thin`); });
+  }
   exact(block.costs?.items, 4, 'costs.items');
   (block.mustDos || []).forEach((m, i) => { if (!m.title || words(m.text) < 12 || !m.ages) err(`${tag}.mustDos[${i}] thin`); });
   (block.rainyDay || []).forEach((m, i) => { if (!m.title || words(m.text) < 8) err(`${tag}.rainyDay[${i}] thin`); });
@@ -42,6 +47,7 @@ export function validateGuide(g, file = '') {
   checkLang(g.en, 'en', err);
   checkLang(g.es, 'es', err);
   if (g.en && g.es) {
+    if (Boolean(g.en.byAge) !== Boolean(g.es.byAge)) err('byAge must be in both languages');
     for (const k of ['mustDos', 'rainyDay', 'safety']) if ((g.en[k] || []).length !== (g.es[k] || []).length) err(`es.${k} length differs`);
     const ep = (g.en.costs?.items || []).map(i => i.price).join('|'), sp = (g.es.costs?.items || []).map(i => i.price).join('|');
     if (ep !== sp) err('es cost prices differ from en');
